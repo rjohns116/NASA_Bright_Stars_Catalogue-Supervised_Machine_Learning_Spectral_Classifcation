@@ -3,7 +3,7 @@
 ## Overview
 The goal of this project is to train a machine learning model to correctly classify stars by their spectral class using the `scikit-learn` Python module.
 
-The `BSC5P` table, which contains star properties like luminosity, visual magnitude and UBV color, was used to train and test the model. The `BSC5P` table can be found in the [Bright Star Catalog](https://data.nasa.gov/dataset/bright-star-catalog) on NASA's [Open Data Portal](https://data.nasa.gov/).
+The `BSC5P` table, which contains star properties like **luminosity**, **visual magnitude** and **UBV color**, was used to train and test the model. The `BSC5P` table can be found in the [Bright Star Catalog](https://data.nasa.gov/dataset/bright-star-catalog) on NASA's [Open Data Portal](https://data.nasa.gov/).
 
 ## Background
 A star's spectral class is a representation of its temperature, including descriptions of its **M-K system** classification, **subclasses**, **luminosity** and other characteristics like **metallicity** and chemical properties (known as **"pecularity tags"**).
