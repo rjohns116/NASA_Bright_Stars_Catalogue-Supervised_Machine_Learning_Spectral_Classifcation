@@ -1,4 +1,4 @@
-# 🚀✨ NASA Bright Stars Catalogue - Supervised Machine Learning Spectral Classification
+# 🚀✨ NASA Bright Star Catalogue - Supervised Machine Learning Spectral Classification
 
 ## Overview
 The goal of this project is to train a machine learning model to correctly classify stars by their spectral class using the `scikit-learn` Python module.
