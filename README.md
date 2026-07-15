@@ -6,7 +6,7 @@ The goal of this project is to train a machine learning model to correctly class
 The `BSC5P` table, which contains star properties like **luminosity**, **visual magnitude** and **UBV color**, was used to train and test the model. The `BSC5P` table can be found in the [Bright Star Catalog](https://data.nasa.gov/dataset/bright-star-catalog) on NASA's [Open Data Portal](https://data.nasa.gov/).
 
 ## Background
-A star's spectral class is a representation of its temperature, including descriptions of its **M-K system** classification, **subclasses**, **luminosity** and other characteristics like **metallicity** and chemical properties (known as **"pecularity tags"**).
+A star's spectral class is a representation of its temperature, including descriptions of its **M-K system** classification, **subclasses**, **luminosity** and other characteristics like **metallicity** and chemical properties (known as **"peculiarity tags"**).
 
 It is useful to know a star's spectral class because it is used to:
    - understand a star's physical properties like **temperature, color** and **luminosity**
@@ -75,7 +75,7 @@ Run `pip install -r requirements.txt` to install all of the necessary libraries.
  `_03_evaluation.py` was used to determine how well the model performed.
 
 **Responsibilities:**
-- Define `parse()` and `score()` functions used to turn each spectral class into a **numeric value**
+- Define `parse()` and `score()` functions used to convert each spectral class into a **numeric value**
 - Calculate the **distance** between each prediction and the true spectral class value as a **distance score**
 - Evaluate **correctness** (distance score `<=1.4` is defined as a "correct" prediction)
 - Use distance-score metrics (**accuracy, error rate, mean distance error, median distance error** and **severe error rate**) to describe how well the model predicted spectral class for new stars
