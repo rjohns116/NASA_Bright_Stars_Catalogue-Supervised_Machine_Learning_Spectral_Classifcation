@@ -61,7 +61,7 @@ Run `pip install -r requirements.txt` to install all of the necessary libraries.
 - Standardize formatting
 
 ## Model Training
-- `_02_training.py` was used to train a decision tree model in a **supervised** learning experiment, using **star properties** as features and **spectral class** as the target.
+ `_02_training.py` was used to train a decision tree model in a **supervised** learning experiment, using **star properties** as features and **spectral class** as the target.
 
 **Responsibilities:**
 - Encode categorical data
@@ -72,7 +72,7 @@ Run `pip install -r requirements.txt` to install all of the necessary libraries.
 - Visualize **predictions** and **true spectral class** values in a dataframe side by side
 
 ## Model Evaluation
-- `_03_evaluation.py` was used to determine how well the model performed.
+ `_03_evaluation.py` was used to determine how well the model performed.
 
 **Responsibilities:**
 - Define `parse()` and `score()` functions used to turn each spectral class into a **numeric value**
