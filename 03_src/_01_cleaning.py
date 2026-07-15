@@ -6,7 +6,7 @@ import numpy as np
 #-----------------------------------------------------
 
 #Get tables from HTML source and assign main data table to a variable
-tables = pd.read_html("../data/raw/V_50.html")
+tables = pd.read_html("01_data/01_raw/V_50.html")
 
 data = tables[0]
 
@@ -188,7 +188,7 @@ features.insert(11,"has_Parallax_arcsec",features.pop("has_Parallax_arcsec"))
 features.insert(13,"has_Absolute_mag",features.pop("has_Absolute_mag"))
 
 #Save the cleaned data as a .csv file
-features.to_csv("../data/processed/V_50_cleaned.csv")
+features.to_csv("01_data/02_processed/V_50_cleaned.csv")
 
 
 

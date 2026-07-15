@@ -8,7 +8,7 @@ from sklearn.tree import DecisionTreeClassifier
 # Import "features" table from cleaning.py
 #-----------------------------------------------------
 
-from cleaning import features
+from _01_cleaning import features
 
 #-----------------------------------------------------
 # Encode categorical data
@@ -46,7 +46,7 @@ clf.fit(X_train,y_train)
 # Save the model
 #-----------------------------------------------------
 
-with open("../models/decision_tree", "wb") as f:
+with open("04_models/decision_tree", "wb") as f:
     pickle.dump(clf, f)
 
 #-----------------------------------------------------

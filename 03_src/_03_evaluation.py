@@ -2,7 +2,7 @@
 import numpy as np
 import pandas as pd
 import regex
-from training import results
+from _02_training import results
 
 #--------------------------------------------------------------
 # Define "parse" and "score" functions
