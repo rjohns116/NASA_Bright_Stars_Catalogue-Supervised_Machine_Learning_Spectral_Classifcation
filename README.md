@@ -1,9 +1,9 @@
-# NASA Bright Stars Catalogue - Supervised Machine Learning Spectral Classification
+# 🚀✨ NASA Bright Star Catalogue - Supervised Machine Learning Spectral Classification
 
 ## Overview
 The goal of this project is to train a machine learning model to correctly classify stars by their spectral class using the `scikit-learn` Python module.
 
-The `BSC5P` table, which contains star properties like luminosity, visual magnitude and UBV color, was used to train and test the model. The `BSC5P` table can be found in the [Bright Star Catalog](https://data.nasa.gov/dataset/bright-star-catalog) on NASA's [Open Data Portal](https://data.nasa.gov/).
+The `BSC5P` table, which contains star properties like **luminosity**, **visual magnitude** and **UBV color**, was used to train and test the model. The `BSC5P` table can be found in the [Bright Star Catalog](https://data.nasa.gov/dataset/bright-star-catalog) on NASA's [Open Data Portal](https://data.nasa.gov/).
 
 ## Background
 A star's spectral class is a representation of its temperature, including descriptions of its **M-K system** classification, **subclasses**, **luminosity** and other characteristics like **metallicity** and chemical properties (known as **"pecularity tags"**).
@@ -32,13 +32,14 @@ stars-classification/
 │   └── exploration.ipynb
 │
 ├── 03_src/
-│   ├── 01_cleaning.py
-│   ├── 02_training.py
-│   └── 03_evaluation.py
+│   ├── _01_cleaning.py
+│   ├── _02_training.py
+│   └── _03_evaluation.py
 │
 ├── 04_models/
 │   └── decision_tree.pkl
 |
+|── .gitignore
 ├── README.md
 ├── requirements.txt 
 ```
@@ -48,7 +49,7 @@ Run `pip install -r requirements.txt` to install all of the necessary libraries.
 
 ## Data Cleaning
 
-`cleaning.py` was used to transform the original dataset into a processed version ready to train a machine learning model.
+`_01_cleaning.py` was used to transform the original dataset into a processed version ready to train a machine learning model.
 
 **Responsibilities:**
 - Load and import the data
@@ -60,7 +61,7 @@ Run `pip install -r requirements.txt` to install all of the necessary libraries.
 - Standardize formatting
 
 ## Model Training
-- `training.py` was used to train a decision tree model in a **supervised** learning experiment, using **star properties** as features and **spectral class** as the target.
+- `_02_training.py` was used to train a decision tree model in a **supervised** learning experiment, using **star properties** as features and **spectral class** as the target.
 
 **Responsibilities:**
 - Encode categorical data
@@ -71,7 +72,7 @@ Run `pip install -r requirements.txt` to install all of the necessary libraries.
 - Visualize **predictions** and **true spectral class** values in a dataframe side by side
 
 ## Model Evaluation
-- `evaluation.py` was used to determine how well the model performed.
+- `_03_evaluation.py` was used to determine how well the model performed.
 
 **Responsibilities:**
 - Define `parse()` and `score()` functions used to turn each spectral class into a **numeric value**
@@ -96,11 +97,11 @@ Overall the model was able to generate accurate spectral class codes for most st
 
 ## How To Execute
 
-- Run `python src/cleaning.py` to clean the original `BSC5P` table.
+- Run `python 03_src/_01_cleaning.py` to clean the original `BSC5P` table.
    - **Output:** `V_50_cleaned.csv`
-- Run `python src/training.py` to train the decision tree model.
+- Run `python 03_src/_02_training.py` to train the decision tree model.
    - **Output:** `decision_tree.pkl` and `results` dataframe
-- Run `python src/evaluation.py` to evaluate the model's performance.
+- Run `python 03_src/_03_evaluation.py` to evaluate the model's performance.
    - **Output:** `metrics` summary table
 
 ## Acknowledgements
@@ -109,7 +110,7 @@ Overall the model was able to generate accurate spectral class codes for most st
 
 The project notebook summarizing **data cleaning methods, training protocol** and **model performance** can be found here:
 
-[exploration.ipynb](notebooks/exploration.ipynb)
+[exploration.ipynb](02_notebooks/exploration.ipynb)
 
 **Tools used:**
 - `numpy` and `pandas` arrays, dataframes and exploratory data analysis methods
